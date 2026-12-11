@@ -17,6 +17,6 @@ La app consulta este manifiesto:
 https://github.com/POMPILIO01/laverga-pc/releases/latest/download/version-pc.json
 ```
 
-Cuando hay una versión nueva, aparece el botón **Actualizar** en la barra superior. Desde ahí se descarga el instalador oficial y se abre para completar la actualización.
+Cuando hay una versión nueva, aparece el botón **Actualizar** en la barra de estado. Desde ahí se descarga el instalador oficial y se abre para completar la actualización. El icono de descarga de la barra superior permite comprobar manualmente si hay novedades.
 
 Este canal es **solo para la app de PC**. La app Android se publica por separado en [laverga-mobile](https://github.com/POMPILIO01/laverga-mobile) y nunca se mezcla con estos archivos.
